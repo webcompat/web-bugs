@@ -1,4 +1,4 @@
-web-bugs
+sudo su && web-bugs
 ========
 
 A repo used by the Web Compatibility community to track issues reported via [webcompat.com](http://webcompat.com)
